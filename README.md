@@ -1,17 +1,8 @@
 <div align="center">
 
-<pre>
- ###   ####   #   #  ####    ###   #   #   ###   ####          ###   ###   #      #####  #
-#   #  #   #  #   #  #   #  #   #  #  #   #   #  #   #          #   #   #  #        #    #
-#   #  #   #  #   #  #   #  #   #  # #    #   #  #   #          #   #   #  #        #    #
-#####  ####   #   #  ####   #####  ##     #####  ####           #   #####  #        #    #
-#   #  #   #  #   #  #   #  #   #  # #    #   #  # #         #  #   #   #  #        #    #
-#   #  #   #  #   #  #   #  #   #  #  #   #   #  #  #        #  #   #   #  #        #    #
-#   #  ####    ###   ####   #   #  #   #  #   #  #   #        ##    #   #  #####  #####  #####
-</pre>
+<img src="assets/abubakar-scan-banner.svg" width="100%" alt="Muhammad Abubakar Jalil animated scanline banner" />
 
-### MUHAMMAD ABUBAKAR JALIL
-**Data Science Student @ UET Lahore | AI/ML Explorer | Software Developer**
+### Data Science Student @ UET Lahore | AI/ML Explorer | Software Developer
 
 </div>
 
