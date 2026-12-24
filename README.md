@@ -1,6 +1,21 @@
-# Hi 👋 I'm Muhammad Abubakar Jalil
+<div align="center">
 
-### 🎓 Data Science Student @ UET Lahore | AI/ML Explorer | Software Developer
+<pre>
+ ###   ####   #   #  ####    ###   #   #   ###   ####          ###   ###   #      #####  #
+#   #  #   #  #   #  #   #  #   #  #  #   #   #  #   #          #   #   #  #        #    #
+#   #  #   #  #   #  #   #  #   #  # #    #   #  #   #          #   #   #  #        #    #
+#####  ####   #   #  ####   #####  ##     #####  ####           #   #####  #        #    #
+#   #  #   #  #   #  #   #  #   #  # #    #   #  # #         #  #   #   #  #        #    #
+#   #  #   #  #   #  #   #  #   #  #  #   #   #  #  #        #  #   #   #  #        #    #
+#   #  ####    ###   ####   #   #  #   #  #   #  #   #        ##    #   #  #####  #####  #####
+</pre>
+
+### MUHAMMAD ABUBAKAR JALIL
+**Data Science Student @ UET Lahore | AI/ML Explorer | Software Developer**
+
+</div>
+
+---
 
 I’m an undergraduate Data Science student at the **University of Engineering and Technology (UET), Lahore, Pakistan**. I enjoy turning ideas into practical software projects and exploring how data, AI, and technology can solve real-world problems.
 
@@ -31,7 +46,7 @@ My interests sit at the intersection of:
 **Programming & Development**
 
 ![Python](https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5- basics-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-basics-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-basics-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-GitHub-F05032?style=for-the-badge&logo=git&logoColor=white)
 
